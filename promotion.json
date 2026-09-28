@@ -1,5 +1,31 @@
 {
-  "square_banner" : "https://raw.githubusercontent.com/shamimbdpro/promotion/refs/heads/main/get-discount-monthly.webp",
-  "link" : "https://codepopular.com/product/easymedia",
-  "active" : "no"
+  "square_banner": "https://raw.githubusercontent.com/shamimbdpro/promotion/refs/heads/main/get-discount-monthly.webp",
+  "link": "https://codepopular.com/product/easymedia",
+  "active": "no",
+  "posts": [
+    {
+      "title": "How to Find the Best WordPress Coder for Hire",
+      "link": "https://codepopular.com/how-to-find-the-best-wordpress-coder-for-hire/",
+      "date": "2026-06-10",
+      "excerpt": "The market for a WordPress coder for hire is flooded with developers claiming full-stack expertise. The real issue arises when a developer can’t write a..."
+    },
+    {
+      "title": "WooPaddle vs PimiPay: Which Is the Best Paddle WooCommerce Plugin for Your Store in 2026?",
+      "link": "https://codepopular.com/best-paddle-woocommerce-plugin-for-your-store/",
+      "date": "2026-05-25",
+      "excerpt": "There are a few reliable options to consider when searching for the best Paddle WooCommerce plugin. Currently, WooPaddle and Pimipay are the leading contenders for..."
+    },
+    {
+      "title": "Best Paddle WordPress Plugin for WooCommerce 2026: Everything You Need to Know",
+      "link": "https://codepopular.com/best-paddle-wordpress-plugin-for-woocommerce/",
+      "date": "2026-05-22",
+      "excerpt": "Selling digital products or software subscriptions globally with your WooCommerce store comes with challenges. You have to handle complex international laws, recurring billing cycles, and..."
+    },
+    {
+      "title": "10 Best WordPress Backup Plugins in 2026 (Free and Paid)",
+      "link": "https://codepopular.com/best-wordpress-backup-plugins/",
+      "date": "2026-05-06",
+      "excerpt": "Website security in the WordPress ecosystem is becoming more complex than ever before. Patchstack noted more than 11000 WordPress vulnerabilities last year alone. This is..."
+    }
+  ]
 }
