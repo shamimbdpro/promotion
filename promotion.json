@@ -1,7 +1,7 @@
 {
-  "square_banner": "https://raw.githubusercontent.com/shamimbdpro/promotion/refs/heads/main/get-discount-monthly.webp",
+  "square_banner": "https://raw.githubusercontent.com/shamimbdpro/promotion/refs/heads/main/get-discount.webp",
   "link": "https://codepopular.com/product/easymedia",
-  "active": "no",
+  "active": "yes",
   "posts": [
     {
       "title": "Paddle vs Stripe for WooCommerce: 7 Critical Differences (2026)",
